@@ -1,0 +1,40 @@
+body {
+    margin: 35px;
+}
+
+.card {
+
+    background-color: pink;
+    color: darkorchid;
+    border-bottom: 3px blueviolet solid;
+
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    width: 350px;
+
+    display: flex;
+    padding: 15px;
+    justify-content: space-around;
+
+    margin: 0 auto;   /* same as margin-left: auto margin-right: auto*/
+
+}
+
+.avatar {
+    width: 80px;
+}
+
+
+.red-circle {
+
+    margin: 400px auto;         /* margin-top: 400px */
+    height: 75px;               /* margin-bottom: 400px */
+    width: 75px;                /* margin-leftL auto*/
+    border-radius: 100%;        /* margin-right: auto*/
+    background: #BC002D;       
+
+}
+
+
+/*3:19*/
